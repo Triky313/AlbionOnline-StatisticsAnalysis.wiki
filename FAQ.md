@@ -1,5 +1,3 @@
-# FAQ
-
 ### Which operating system is supported❔
 ✅﻿ Windows 10 or 11 (home, pro, enterprise)
 
