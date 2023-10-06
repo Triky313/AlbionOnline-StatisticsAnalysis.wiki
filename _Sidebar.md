@@ -3,4 +3,4 @@
 * 💬[FAQ](https://github.com/Triky313/AlbionOnline-StatisticsAnalysis/wiki/FAQ)
 
 # 👷 Developers
-* 🌍[Home](https://github.com/Triky313/AlbionOnline-StatisticsAnalysis/wiki#translation)
+* 🌍[Translation](https://github.com/Triky313/AlbionOnline-StatisticsAnalysis/wiki#translation)
