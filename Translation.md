@@ -8,6 +8,7 @@ You can find language codes here: https://www.andiamo.co.uk/resources/iso-langua
 
 ## Create file
 Copy the en-US file and change everything, then all APP-CODES should be available.
+
 `<translation name = "EVERY_3_DAYS">HERE YOUR TEXT</translation>`
 
 ## Values in curly brackets
