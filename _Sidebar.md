@@ -3,7 +3,7 @@
 * 💬[FAQ](https://github.com/Triky313/AlbionOnline-StatisticsAnalysis/wiki/FAQ)
 
 # 📦 Data
-* 💱[Contributing](https://github.com/Triky313/AlbionOnline-StatisticsAnalysis/wiki/Prices)
+* 💱[Prices](https://github.com/Triky313/AlbionOnline-StatisticsAnalysis/wiki/Prices)
 
 # 👷 Developers
 * 🛠[Contributing](https://github.com/Triky313/AlbionOnline-StatisticsAnalysis/wiki/Contributing)
