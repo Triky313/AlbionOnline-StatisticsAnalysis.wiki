@@ -1,7 +1,10 @@
 # Which operating system is supported?
 :white_check_mark:﻿ Windows 10 or 11 (home, pro, enterprise)
+
 :x:﻿ Windows XP, Vista, 7 and 8 are not supported!
+
 :x:﻿ Linux is currently not supported!
+
 :x:﻿ Mac is currently not supported!
 
 # Can I use the tool with ExitLag or VPN?
@@ -56,3 +59,33 @@ Download: https://github.com/Triky313/AlbionOnline-StatisticsAnalysis/releases
 
 # My damage meter is not working, but everything else is, what can I do?
 At the top left of the damage meter is a button that can be used to switch the damage meter on and off.
+
+# I have a virus/trojan alert, what can I do?
+Currently some of you seem to have problems with virus or Trojan messages.
+
+## Why is that?
+There can be various reasons for this.
+- Signature change in the antivirus database
+- Heuristic analysis: Tools with unusual behavior, e.g. access to files, network communication, or the use of certain APIs.
+- False alarms 
+- Compression or packing
+- Missing code signature
+To name just a few.
+
+One reason for triggering the alarm is likely that the tool has access to network traffic and can load and save data on your system. So, it's completely normal at first that an antivirus program thinks something might be wrong here.
+
+The last changes I made were the following:
+https://github.com/Triky313/AlbionOnline-StatisticsAnalysis/commit/3ede20c49a4b0e55c84a5563244bfd5056dea504
+After that there was only the version update, so you can all get the update automatically.
+
+VirusTotal unfortunately also shows some hits, which was never the case before:
+https://www.virustotal.com/gui/file/0b878417717f2ffbab14b7ccb9325e234f63750d5c1f2e081459db21d5ecc497
+In addition, the pre-release update URL, which is located directly at github, seems to have been reported, which is also not good. However, there is no Trojan or virus in the file itself.
+https://raw.githubusercontent.com/Triky313/AlbionOnline-StatisticsAnalysis/main/src/StatisticsAnalysisTool/ao-pre-release-update-check.xml
+
+## From my side, I can tell you that under no circumstances will I install viruses or other shady software in the tool, ever.
+
+> If some people are still not sure, there is currently no other option than to avoid the tool.
+
+> For those who want to continue using the tool, the tool must be allowed in the AntiVirus program. Preferably on a whitelist.
+> This is different for every anti-virus program, so I can't give you an exact description.
